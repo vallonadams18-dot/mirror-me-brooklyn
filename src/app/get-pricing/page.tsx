@@ -114,13 +114,24 @@ export default function GetPricingPage() {
             consistent. The booth itself is usually the biggest one — a
             full-length mirror booth with studio lighting and an animated
             touchscreen is a different setup than a roaming attendant
-            working the room with a handheld camera, and a branded
-            activation or mosaic wall carries more production than a
+            working the room with a handheld camera, and a{" "}
+            <Link href="/brand-activations" className="underline underline-offset-2">
+              branded activation
+            </Link>{" "}
+            or{" "}
+            <Link href="/mosaic-wall" className="underline underline-offset-2">
+              mosaic wall
+            </Link>{" "}
+            carries more production than a
             standard rental. Hours booked come next: three to four hours
             covers most receptions, and if your night runs long, additional
             hours beyond what you booked are $125 per hour. Travel is
             calculated from your venue&apos;s ZIP code and included in your
-            number up front, so a Brooklyn wedding and a Westchester one
+            number up front, so a{" "}
+            <Link href="/photo-booth-rental-brooklyn" className="underline underline-offset-2">
+              Brooklyn wedding
+            </Link>{" "}
+            and a Westchester one
             won&apos;t carry the same line item. Add-ons — a flower wall or
             champagne wall backdrop, branded overlays for a corporate
             activation, an extra roaming attendant for a bigger guest list —

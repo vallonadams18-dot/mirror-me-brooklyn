@@ -134,7 +134,16 @@ export function LocationPage({ location }: { location: LocationPageData }) {
         <div className="mx-auto max-w-7xl">
           <SectionHeading
             eyebrow="Local coverage"
-            heading={location.nbHeading}
+            heading={
+              location.slug === "photo-booth-rental-brooklyn" ? (
+                <Link
+                  href="/blog/photo-booth-rental-brooklyn-neighborhoods"
+                  className="hover:underline focus-visible:underline"
+                >
+                  {location.nbHeading}
+                </Link>
+              ) : location.nbHeading
+            }
             sub={location.nbSub}
             tone="dark"
           />

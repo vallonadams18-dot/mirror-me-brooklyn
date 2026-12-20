@@ -1,6 +1,6 @@
 interface SectionHeadingProps {
   eyebrow?: string;
-  heading: string;
+  heading: React.ReactNode;
   sub?: string;
   /** dark = on ink background, light = on cream/white background */
   tone?: "dark" | "light";
