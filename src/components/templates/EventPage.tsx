@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Check } from "lucide-react";
+import { CorporateWork } from "@/components/CorporateWork";
 import { BrandLogos } from "@/components/BrandLogos";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CtaButton } from "@/components/Button";
@@ -80,6 +81,8 @@ export function EventPage({ event }: { event: EventPageData }) {
       </section>
 
       {CORPORATE_SLUGS.has(event.slug) && <BrandLogos bg="cream" />}
+
+      {event.slug === "corporate-events" && <CorporateWork />}
 
       {/* Prose */}
       <section className="bg-white px-4 py-20 sm:px-6 sm:py-24 lg:px-8">
@@ -255,7 +258,7 @@ export function EventPage({ event }: { event: EventPageData }) {
         </section>
       )}
 
-      <CtaSection heading={event.cta.heading} sub={event.cta.sub} />
+      <CtaSection heading={event.cta.heading} sub={event.cta.sub} buttonLabel={quoteLabel} />
 
       <JsonLd data={faqJsonLd(event.faqs)} />
       <JsonLd

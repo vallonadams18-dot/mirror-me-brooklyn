@@ -4,9 +4,10 @@ import { CtaButton } from "./Button";
 interface CtaSectionProps {
   heading: string;
   sub: string;
+  buttonLabel?: string;
 }
 
-export function CtaSection({ heading, sub }: CtaSectionProps) {
+export function CtaSection({ heading, sub, buttonLabel = "Get a Free Quote" }: CtaSectionProps) {
   return (
     <section className="cv-auto relative overflow-hidden bg-ink px-4 py-24 sm:px-6 sm:py-28 lg:px-8">
       <div
@@ -25,7 +26,7 @@ export function CtaSection({ heading, sub }: CtaSectionProps) {
           {sub}
         </p>
         <div className="mt-10 flex justify-center">
-          <CtaButton>Get a Free Quote</CtaButton>
+          <CtaButton>{buttonLabel}</CtaButton>
         </div>
         <p className="mt-6 text-sm text-cream/60">
           Or email us at{" "}

@@ -272,46 +272,39 @@
     "breadcrumb": "Corporate Events",
     "meta": {
       "title": "Corporate Photo Booth Rental NYC | Magic Mirror Brooklyn",
-      "description": "Plan a corporate photo booth rental in NYC for a conference, company party or launch. See real events, branded prints and custom backdrops. Request a quote.",
+      "description": "See NYC corporate photo booth rentals for Beautycon and ServiceNow. Get a custom quote for branded prints, custom backdrops and a staffed booth.",
       "canonical": "https://www.magicmirrorbrooklyn.com/corporate-events"
     },
-    "h1": "Corporate Event Photo Booth Rental in NYC",
-    "heroSub": "Planning a conference, product launch or company party? We’ll match the booth to your venue, build a backdrop around your brand and staff the experience from setup to the last photo.",
+    "h1": "Corporate Photo Booth Rentals & Brand Activations in NYC",
+    "heroSub": "From a custom-built backdrop to the print guests take home, our Brooklyn team designs, fabricates and runs your photo booth. Tell us what you’re planning for your launch, conference or company party.",
     "heroImg": {
-      "alt": "Corporate Event Photo Booth Rental in NYC — photo booth set up at a New York venue",
-      "src": "/img/corporate-hero.jpg"
+      "src": "/img/branded-14.jpg",
+      "alt": "Guest in orange posing beside the checkerboard booth and floral Beautycon backdrop"
     },
     "checklist": [
       {
-        "title": "Fully brandable",
-        "desc": "Wrap, start screen, overlays and gallery in your colors."
+        "title": "In-house fabrication",
+        "desc": "Custom signs, backdrops and booth wraps."
       },
       {
-        "title": "Lead capture",
-        "desc": "Opt-in contact collection and a report afterwards."
+        "title": "On-site team",
+        "desc": "We install, test, staff and pack up your booth."
       },
       {
-        "title": "$3M insured",
-        "desc": "COIs and venue paperwork handled without chasing."
+        "title": "Optional lead capture",
+        "desc": "Guests choose whether to share their details."
       },
       {
-        "title": "Attendant included",
-        "desc": "Your team runs the event, not the booth."
+        "title": "$3M liability coverage",
+        "desc": "Certificate of insurance available for your venue."
       }
     ],
     "prose": [
       {
-        "heading": "Two corporate events, two different setups",
+        "heading": "Bring your campaign into the room",
         "paragraphs": [
-          "At the Google Cloud × Figma community mixer, groups gathered in front of a blue and orange flower wall. We added a custom logo sign above the guests and a branded frame around each print.",
-          "For a ServiceNow conference, we paired a blue backdrop with a matching print frame. The campaign message appeared behind attendees and on the photos they took home."
-        ]
-      },
-      {
-        "heading": "What can we customize for your event?",
-        "paragraphs": [
-          "Start with the photo guests will take home. Send your logo, colors and campaign artwork, and we can carry the design from the welcome screen to the printed photo and digital gallery.",
-          "For a product launch, we can fabricate custom signage, print a backdrop or wrap the booth. Allow two to three weeks for a full wrap. On a shorter timeline, ask about digital branding."
+          "Send us your brand guide, a venue photo and the artwork your team wants guests to remember. We’ll help you decide where the logo belongs, how wide the backdrop should be for group shots and what guests will see on the welcome screen.",
+          "We make custom signs, print backdrops and wrap booths in-house. For a full wrap, allow two to three weeks. If your date is closer, we can focus on the screen, animations and print design."
         ]
       },
       {
@@ -321,53 +314,69 @@
         ]
       },
       {
-        "heading": "Working around corporate venue logistics",
+        "heading": "Planning the load-in and guest flow",
         "paragraphs": [
-          "Midtown offices, hotel ballrooms, convention centers and gallery spaces all come with loading dock windows, freight elevator bookings, building engineers and COI requirements. We handle that paperwork as a matter of course and plan the load-in around your venue's actual access rather than the floor plan.",
-          "For multi-day trade shows, the roaming booth is often the better answer than a static one — it covers a stand where footfall is spread across a day rather than concentrated in an evening."
+          "If 300 guests arrive over three hours, the booth plan will look different than if everyone has a 30-minute reception before dinner. Send your run of show so we can recommend a staffed station, a roaming photographer or both.",
+          "We’ll coordinate freight elevator access, loading times, power and insurance paperwork with your venue. For multi-day events, we’ll also plan daily opening checks and overnight storage with you."
         ]
       }
     ],
-    "recEyebrow": "Our recommendation",
-    "recHeading": "Built for brand and corporate work",
-    "recSub": "The three we recommend most for activations, conferences and company events.",
+    "recEyebrow": "Booth options",
+    "recHeading": "Which booth fits your event?",
+    "recSub": "Choose the moment you want guests to remember. We’ll help you plan the space and staffing.",
     "recCards": [
       {
-        "href": "/roaming-photo-booth",
-        "img": "/img/roamer-hero-2.jpg",
-        "alt": "Roaming Photo Booth rental for corporate events in NYC",
+        "href": "/mirror-x-photo-booth",
+        "img": "/img/mirror-x-hero.jpg",
+        "alt": "Mirror X photo booth set up with red carpet and stanchions at a New York venue",
         "video": false,
-        "title": "Roaming Photo Booth",
-        "desc": "No booth, no line. An attendant works the room with a handheld capture system and brings the camera to your guests."
+        "title": "Mirror X",
+        "desc": "Welcome gala guests with a six-foot interactive mirror, custom animations and instant prints."
+      },
+      {
+        "href": "/ai-photo-booth",
+        "img": "/img/ai-booth-hero-2.jpg",
+        "alt": "AI photo booth before and after — guest transformed into a branded fitness character",
+        "video": false,
+        "title": "AI Photo Booth",
+        "desc": "Turn a guest portrait into a scene from your campaign with a custom visual theme."
+      },
+      {
+        "href": "/vogue-booth",
+        "img": "/img/vogue-booth-hero.jpg",
+        "alt": "Vogue Video Booth Rental in NYC — set up at a New York event venue",
+        "video": false,
+        "title": "Vogue Booth",
+        "desc": "Give a fashion or beauty launch a runway moment with a walk-in light tunnel."
+      },
+      {
+        "href": "/studio-booth",
+        "img": "/img/hero-gold-wall.jpg",
+        "alt": "Guests posing for the studio booth in front of a gold sequin wall at a New York gala",
+        "video": false,
+        "title": "Branded Studio Booth",
+        "desc": "Photograph teams against a custom backdrop and send each guest home with a branded print."
       },
       {
         "href": "/mosaic-wall",
         "img": "/img/mosaic-hero.jpg",
-        "alt": "Mosaic Wall rental for corporate events in NYC",
+        "alt": "Photo Mosaic Wall Rental in NYC — set up at a New York event venue",
         "video": false,
-        "title": "Mosaic Wall",
-        "desc": "Every guest photo prints as a sticker they place themselves. By the end of the night the wall is one enormous image."
+        "title": "Photo Mosaic Wall",
+        "desc": "Guests add their photos to a wall that gradually reveals your company logo."
       },
       {
-        "href": "/branded-photo-booth",
-        "img": "/img/branded-hero-2.jpg",
-        "alt": "Branded Booth rental for corporate events in NYC",
+        "href": "/roaming-photo-booth",
+        "img": "/img/roamer-hero-2.jpg",
+        "alt": "Guest sharing her photo from the ring-light roaming booth at a New York party",
         "video": false,
-        "title": "Branded Booth",
-        "desc": "Full booth wrap, custom start screen, branded overlays and a microsite — plus opt-in data capture your marketing team can actually use."
+        "title": "Roaming Photo Booth",
+        "desc": "Bring the camera to networking groups, cocktail tables and sponsor lounges."
       }
     ],
     "galleryEyebrow": "Real events",
-    "galleryHeading": "Corporate photo booth gallery",
+    "galleryHeading": "More from our corporate events",
     "gallery": [
-      {
-        "src": "/img/gallery-gcf-01.jpg",
-        "alt": "Guests at the Google Cloud × Figma mixer in front of a blue and orange flower wall"
-      },
-      {
-        "src": "/img/gallery-snow-01.jpg",
-        "alt": "Three conference guests at the blue ServiceNow photo backdrop"
-      },
       {
         "alt": "Branded photo booth activation at a corporate event in New York",
         "src": "/img/branded-hero-2.jpg"
@@ -391,10 +400,6 @@
       {
         "alt": "Roaming photo booth attendant working a corporate event in NYC",
         "src": "/img/roamer-hero-2.jpg"
-      },
-      {
-        "src": "/img/gallery-gcf-01.jpg",
-        "alt": "Eight guests crowd into the frame at the Google Cloud × Figma corporate mixer"
       },
       {
         "src": "/img/gallery-bz-11.jpg",
@@ -442,6 +447,14 @@
         "a": "Yes. Images and any contact data collected at your activation belong to you. We provide the gallery and the report and you decide what happens next."
       },
       {
+        "q": "How many guests can use a booth during our reception?",
+        "a": "Capacity depends on your busiest time window, group size and the experience you choose. Share those details with your guest count so we can estimate sessions per hour and recommend the number of stations."
+      },
+      {
+        "q": "Can you cover a multi-day conference?",
+        "a": "Yes. Send the show hours, move-in and move-out times, and any overnight equipment rules. We’ll plan staffing, daily setup checks and breakdown around the venue schedule."
+      },
+      {
         "q": "How much does a photo booth rental cost in NYC?",
         "a": "Pricing depends on which booth you choose, how many hours you need, and where your venue is. Every quote is built for your specific event rather than pulled off a rate card, so the fastest way to a real number is the quote form — it takes about 30 seconds. Additional hours beyond your booked time are $125 per hour."
       },
@@ -455,49 +468,29 @@
       },
       {
         "q": "How long does setup take?",
-        "a": "About 20 minutes from the moment we walk in until we are taking the first picture. We arrive a full hour before your scheduled start time so everything is tested and ready. If you need us on site earlier than that, idle time is $150 per hour."
+        "a": "We usually arrive an hour before service for a standard booth. Custom installations and venues with restricted loading access may require more time. We’ll confirm the schedule in advance. Requested early access or idle time is $150 per hour."
       },
       {
         "q": "Do you carry insurance and can you provide a COI for my venue?",
         "a": "Yes. We carry a $3 million insurance policy. If your venue needs a certificate of insurance naming them as additionally insured, reply to your booking confirmation with their contact email and we will send it over."
       }
     ],
-    "browseHeading": "Browse the booths",
+    "browseHeading": "Explore more event options",
     "browse": [
       {
-        "href": "/mirror-photo-booth",
-        "title": "Mirror Photo Booth rental in NYC",
-        "desc": "The full-length interactive mirror that started it all — animated touchscreen, studio lighting, and prints in your hands in seconds."
+        "href": "/brand-activations",
+        "title": "Brand activations",
+        "desc": "Plan a product launch or a branded guest experience."
       },
       {
-        "href": "/mirror-x-photo-booth",
-        "title": "Mirror X for corporate events",
-        "desc": "Welcome guests to a launch or awards night with a six-foot frameless mirror, branded animations and instant prints."
+        "href": "/trade-show-photo-booth",
+        "title": "Trade show booths",
+        "desc": "Build a photo stop into your exhibit or sponsor lounge."
       },
       {
-        "href": "/360-photo-booth",
-        "title": "360 Photo Booth rental in NYC",
-        "desc": "A slow-motion camera orbits your guests on a lit platform. It draws a crowd from the moment it switches on."
-      },
-      {
-        "href": "/glam-booth",
-        "title": "Glam Booth rental in NYC",
-        "desc": "The black-and-white, skin-smoothing look made famous on the red carpet. Every guest leaves looking like the shot was retouched."
-      },
-      {
-        "href": "/vogue-booth",
-        "title": "Vogue Booth rental in NYC",
-        "desc": "A 3D backdrop guests step inside, lined with programmable LED lighting. Ten seconds in, they have a video worth posting."
-      },
-      {
-        "href": "/roaming-photo-booth",
-        "title": "Roaming Photo Booth rental in NYC",
-        "desc": "No booth, no line. An attendant works the room with a handheld capture system and brings the camera to your guests."
-      },
-      {
-        "href": "/green-screen-photo-booth",
-        "title": "Green Screen Booth rental in NYC",
-        "desc": "Drop your guests anywhere — a skyline, a brand world, a set built for your theme. Backgrounds designed with you in advance."
+        "href": "/branded-photo-booth",
+        "title": "Custom booth branding",
+        "desc": "Explore wraps, welcome screens and print designs."
       }
     ],
     "cta": {
@@ -509,7 +502,7 @@
       "title": "Corporate Event Photo Booth Ideas That Actually Get Used",
       "desc": "Branding, lead capture and the right booth for launches, parties and trade shows."
     },
-    "gallerySub": "See the Google Cloud × Figma mixer and ServiceNow conference setups, followed by more corporate events."
+    "gallerySub": "Browse booth installations, sponsor lounges and team celebrations."
   },
   {
     "slug": "special-occasions",
