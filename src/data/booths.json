@@ -2298,16 +2298,16 @@
     "breadcrumb": "AI Photo Booth",
     "meta": {
       "title": "AI Photo Booth Rental NYC | Magic Mirror Brooklyn",
-      "description": "Rent an AI photo booth in NYC. Real-time AI filters, virtual backgrounds and branded overlays with instant sharing and an attendant included.",
+      "description": "Rent an AI photo booth in New York City. See before-and-after portraits, choose custom styles for your event and get unlimited sessions with an attendant.",
       "canonical": "https://www.magicmirrorbrooklyn.com/ai-photo-booth"
     },
     "h1": "AI Photo Booth Rental in NYC",
-    "heroSub": "Guests step in front of the camera and AI restyles the shot in seconds — new outfits, new backgrounds, a version of themselves they have never seen. It is the booth people talk about on the way home.",
+    "heroSub": "Your guests can pose for a superhero portrait, step into a 1970s disco or wear their team’s jersey. You choose the styles with us before the event. Guests get their photos by text, email or QR code.",
     "heroImg": {
       "src": "/img/ai-booth-hero-2.jpg",
       "alt": "AI photo booth before and after — guest transformed into a branded fitness character"
     },
-    "includedLabel": "Included with every ai photo booth rental",
+    "includedLabel": "Included with every AI photo booth rental",
     "included": [
       "AI-powered capture with real-time transformations",
       "Virtual backgrounds and style presets built for your event",
@@ -2346,7 +2346,7 @@
       "Weddings",
       "Trade shows"
     ],
-    "galleryHeading": "The AI photo booth in the room",
+    "galleryHeading": "AI photo booth examples and before-and-after portraits",
     "gallery": [
       {
         "src": "/img/ai-booth-1.jpg",
@@ -2489,7 +2489,7 @@
       {
         "href": "/ai-photo-booth-manhattan",
         "title": "AI Photo Booth in Manhattan",
-        "desc": "See pricing and availability."
+        "desc": "Planning a conference or launch? Check booth space and insurance requirements for Manhattan venues."
       },
       {
         "href": "/ai-photo-booth-queens",
