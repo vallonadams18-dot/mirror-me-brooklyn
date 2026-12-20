@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pageMeta } from "@/lib/metadata";
 import { CtaButton } from "@/components/Button";
 import { CtaSection } from "@/components/CtaSection";
@@ -73,7 +74,10 @@ export default function GalleryPage() {
             Photo Booth Gallery — Real NYC Events
           </h1>
           <p className="mt-5 text-base leading-relaxed text-cream/70 sm:text-lg">
-            Weddings, mitzvahs, proms, bridal showers and brand activations
+            Weddings, mitzvahs, proms, bridal showers and{" "}
+            <Link href="/brand-activations" className="underline underline-offset-2">
+              brand activations
+            </Link>{" "}
             across New York and the tri-state area.
           </p>
           <div className="mt-8 flex justify-center">

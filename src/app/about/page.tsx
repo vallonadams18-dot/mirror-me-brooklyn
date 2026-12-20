@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pageMeta } from "@/lib/metadata";
 import Image from "next/image";
 import { CtaButton } from "@/components/Button";
@@ -67,7 +68,11 @@ export default function AboutPage() {
               </p>
               <p>
                 So every event we plan starts with the same question: who is
-                actually in this room? A corporate holiday party in Midtown, a
+                actually in this room? A{" "}
+                <Link href="/corporate-events" className="underline underline-offset-2">
+                  corporate holiday party
+                </Link>{" "}
+                in Midtown, a
                 Brooklyn wedding where half the guests flew in, a Sweet Sixteen
                 where the crowd is fifteen — those are three completely
                 different jobs, even if the booth looks the same in the corner.

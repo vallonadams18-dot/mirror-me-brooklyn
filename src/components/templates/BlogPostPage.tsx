@@ -47,7 +47,15 @@ export function BlogPostPage({ post }: { post: BlogPost }) {
             {post.h1}
           </h1>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-cream/75 sm:text-lg">
-            {post.excerpt}
+            {post.slug === "corporate-event-photo-booth-ideas"
+              ? post.excerpt.split(/(corporate photo booth)/).map((part, index) =>
+                  part === "corporate photo booth" ? (
+                    <Link key={index} href="/corporate-events" className="underline underline-offset-2">
+                      {part}
+                    </Link>
+                  ) : part,
+                )
+              : post.excerpt}
           </p>
           <div className="relative mt-10 aspect-[16/9] overflow-hidden rounded-card ring-1 ring-white/15">
             <Image
