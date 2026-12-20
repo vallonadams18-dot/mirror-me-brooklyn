@@ -5,15 +5,12 @@ import { SITE } from "@/lib/site";
 export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
-
   const entry = (
     path: string,
     changeFrequency: "weekly" | "monthly" | "yearly",
     priority: number,
   ) => ({
     url: `${SITE.url}${path}`,
-    lastModified,
     changeFrequency,
     priority,
   });
