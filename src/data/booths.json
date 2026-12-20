@@ -2302,12 +2302,12 @@
       "canonical": "https://www.magicmirrorbrooklyn.com/ai-photo-booth"
     },
     "h1": "AI Photo Booth Rental in NYC",
-    "heroSub": "Guests step in front of the camera and AI restyles the shot in seconds — new outfits, new backgrounds, a version of themselves they have never seen. It is the booth people talk about on the way home.",
+    "heroSub": "One photo can put a guest in a basketball jersey or on the cover of a fashion magazine. You choose the looks with us before the event. Guests pick their favorite and take the portrait home on their phone.",
     "heroImg": {
       "src": "/img/ai-booth-hero-2.jpg",
       "alt": "AI photo booth before and after — guest transformed into a branded fitness character"
     },
-    "includedLabel": "Included with every ai photo booth rental",
+    "includedLabel": "Included with every AI photo booth rental",
     "included": [
       "AI-powered capture with real-time transformations",
       "Virtual backgrounds and style presets built for your event",
@@ -2319,17 +2319,17 @@
     "video": null,
     "prose": [
       {
-        "heading": "What is an AI photo booth?",
+        "heading": "What happens at the booth?",
         "paragraphs": [
-          "An AI photo booth captures your guests the way any good booth does — and then the software goes to work. In seconds, guests see themselves restyled: dropped into a different decade, dressed for a magazine editorial, or standing somewhere they have never been. No green screen, no waiting, no app to download.",
-          "It is the newest booth in our range and the one that generates the strongest reaction, because the output is genuinely surprising. People run their session, see the result, and immediately queue again to try a different style."
+          "Our attendant helps guests choose a look and pose for a photo. The booth uses AI to change the outfit, background or art style. Guests can compare the original with the finished portrait, then get a copy by text, email or QR code.",
+          "For a sports event, for example, a guest can walk up in a suit and leave with a portrait in a basketball jersey. There’s no wardrobe change, green screen or app to download."
         ]
       },
       {
-        "heading": "What is included with an AI photo booth rental",
+        "heading": "How do we customize the portraits?",
         "paragraphs": [
-          "Every AI booth rental includes a trained attendant for the full booking, unlimited sessions, and instant delivery to your guests' phones by text, email or QR code. You also get an online gallery of everything created at the event.",
-          "The AI styles are chosen with you in advance to fit your event — elegant for a wedding, on-brand for a product launch, playful for a birthday. Branded overlays and opt-in data capture are available for corporate events, which is why this booth has become a favorite for activations."
+          "We plan the looks around your event. For a product launch, we can match the background to your campaign and put your logo on the finished portrait. For a wedding, you might choose a vintage look inspired by the decade you met.",
+          "Your rental includes unlimited sessions and an online gallery. For trade shows and brand activations, guests can also opt in to share their contact details with your team."
         ]
       },
       {
@@ -2478,7 +2478,7 @@
     ],
     "cta": {
       "heading": "Book the AI photo booth for your event",
-      "sub": "Tell us your date, venue and rough guest count. We will come back with real pricing — travel included, nothing hidden."
+      "sub": "Send us your date, venue and estimated guest count. We’ll quote the rental and account for travel based on your venue’s ZIP code."
     },
     "comboLinks": [
       {
