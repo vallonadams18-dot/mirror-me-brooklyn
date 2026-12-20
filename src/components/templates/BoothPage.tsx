@@ -31,6 +31,10 @@ const VINTAGE_GIF_HEADINGS = [
 ];
 
 export function BoothPage({ booth }: { booth: Booth }) {
+  const quoteLabel =
+    booth.slug === "mirror-photo-booth" || booth.slug === "mirror-x-photo-booth"
+      ? "Request a Custom Quote"
+      : "Get a Free Quote";
   // Parse a real "starting at" price (e.g. "$899 for 3 hours") into Offer
   // schema fields. Only renders when booth.startingPrice is a genuine,
   // confirmed figure — never fabricated for booths without one.
@@ -72,7 +76,7 @@ export function BoothPage({ booth }: { booth: Booth }) {
               )}
               <RatingLine className="mt-6" />
               <div className="mt-7">
-                <CtaButton>Get a Free Quote</CtaButton>
+                <CtaButton>{quoteLabel}</CtaButton>
               </div>
               <p className="mt-4 text-sm text-cream/50">
                 Takes about 30 seconds. No obligation.
@@ -124,7 +128,7 @@ export function BoothPage({ booth }: { booth: Booth }) {
                   align="left"
                 />
                 <div className="mt-8">
-                  <CtaButton>Get a Free Quote</CtaButton>
+                  <CtaButton>{quoteLabel}</CtaButton>
                 </div>
               </div>
               <VideoPlayer
@@ -208,7 +212,7 @@ export function BoothPage({ booth }: { booth: Booth }) {
               </ul>
             </div>
             <div className="mt-10">
-              <CtaButton>Get a Free Quote</CtaButton>
+              <CtaButton>{quoteLabel}</CtaButton>
             </div>
           </div>
         </div>
@@ -222,7 +226,7 @@ export function BoothPage({ booth }: { booth: Booth }) {
             <PhotoCarousel images={booth.gallery} />
           </div>
           <div className="mt-12 flex justify-center">
-            <CtaButton>Get a Free Quote</CtaButton>
+            <CtaButton>{quoteLabel}</CtaButton>
           </div>
         </div>
       </section>

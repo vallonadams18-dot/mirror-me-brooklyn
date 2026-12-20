@@ -132,8 +132,8 @@
         "a": "Yes, when the space is level, dry and covered from direct weather. Because the mirror is a glass touchscreen, we avoid direct sun exposure — glare washes out the screen and makes the animations hard to see — so a shaded patio, tent or covered terrace works better than open sun. We'll walk through your outdoor space with you before booking to confirm it's a good fit."
       },
       {
-        "q": "What's the difference between the magic mirror booth and the Mirror X?",
-        "a": "Same experience behind the glass — interactive touchscreen, DSLR photos, unlimited prints, an attendant — the difference is entirely how it looks. The magic mirror has the classic gold wooden frame, which suits weddings, galas and rooms that lean traditional. The Mirror X is six feet of frameless glass built for a more modern, corporate look. Pricing and footprint are the same either way."
+        "q": "How does the Mirror Me compare with the Mirror X?",
+        "a": "The Mirror Me has a classic gold frame. The larger Mirror X stands six feet tall and has a frameless touchscreen. Both include an attendant, DSLR photos and unlimited prints. Each model has its own rate. Send us your date, venue and hours for a custom quote."
       },
       {
         "q": "Can the print template include a monogram or company logo?",
@@ -228,11 +228,11 @@
     "breadcrumb": "Mirror X Booth",
     "meta": {
       "title": "Mirror X Photo Booth Rental NYC | Magic Mirror Brooklyn",
-      "description": "Rent the Mirror X in NYC — six feet of sleek, frameless mirror with every feature of the magic mirror booth, built for corporate events and brand.",
+      "description": "Rent the six-foot Mirror X photo booth for NYC corporate events and product launches. Customize the welcome screen, animations and prints with your brand.",
       "canonical": "https://www.magicmirrorbrooklyn.com/mirror-x-photo-booth"
     },
     "h1": "Mirror X Photo Booth Rental in NYC",
-    "heroSub": "The upgraded mirror — six feet of frameless glass with every feature of our magic mirror booth, in a sleeker profile built for corporate floors.",
+    "heroSub": "Our flagship mirror for corporate events features a six-foot frameless touchscreen. Welcome guests with your brand on screen and send them home with a personalized print.",
     "heroImg": {
       "src": "/img/mirror-x-hero.jpg",
       "alt": "Mirror X photo booth set up with red carpet and stanchions at a New York venue"
@@ -251,21 +251,21 @@
       {
         "heading": "What is the Mirror X booth?",
         "paragraphs": [
-          "The Mirror X is the upgraded version of our magic mirror booth. Same interactive touchscreen experience — animated prompts, on-screen signing, instant prints — but the hardware is a clean sheet of edge-to-edge glass, six feet tall, with no wooden frame around it. Where the original mirror reads ornate and gold, the Mirror X reads modern and minimal.",
-          "Behind the glass it runs the same pro-grade DSLR and studio lighting as the original, so the photos hold up the same way. The difference is entirely in how it looks in the room."
+          "Guests tap the mirror to start, follow the animated prompts and sign their photo on screen. They can take a print with them and share a digital copy straight from the booth.",
+          "A DSLR camera and studio lighting sit behind the glass. Our attendant guides guests through each session and keeps the line moving."
         ]
       },
       {
-        "heading": "Built for corporate floors",
+        "heading": "Branding for launches, conferences and corporate parties",
         "paragraphs": [
           "We built our Mirror X inventory around corporate work: product launches, conferences, holiday parties and brand activations where the booth has to match a designed space rather than decorate it. The slim, frameless profile disappears into a modern venue, takes a branded start screen and overlays cleanly, and photographs well when your event team shoots the room.",
           "Everything our corporate clients ask for is available on it — custom templates with a logo lockup, branded animations, opt-in data capture, and a certificate of insurance for your venue on request."
         ]
       },
       {
-        "heading": "Mirror X or the magic mirror?",
+        "heading": "Mirror X or Mirror Me?",
         "paragraphs": [
-          "Feature for feature they are the same booth — touchscreen, prints, sharing, attendant. The choice is aesthetic. The gold-framed magic mirror suits weddings, galas and any room that leans classic. The Mirror X suits contemporary spaces, corporate branding and show floors.",
+          "Choose the larger Mirror X for a branded welcome at a product launch or trade show. For a gala with classic décor, the gold-framed Mirror Me may suit the room better. We quote each model separately.",
           "Footprint and power are identical too: 10ft x 10ft is optimal, 8ft x 8ft is the minimum, and we need a standard 110V outlet within 15 feet. Setup takes about 20 minutes and we arrive an hour before start time."
         ]
       }
@@ -310,8 +310,8 @@
     "faqHeading": "Mirror X Booth FAQ",
     "faqs": [
       {
-        "q": "What is the difference between the Mirror X and the magic mirror booth?",
-        "a": "The features are identical — interactive touchscreen, DSLR photos, unlimited prints, instant sharing and an attendant. The Mirror X is the newer hardware: six feet of frameless, edge-to-edge glass with a sleeker profile, where the original magic mirror has the classic gold wooden frame. Pick whichever fits your room; pricing works the same way for both."
+        "q": "What’s the difference between Mirror X and Mirror Me?",
+        "a": "Mirror X is the larger model, with a six-foot frameless touchscreen. Mirror Me has a traditional gold frame. Both include unlimited prints, instant sharing and an attendant. Rates differ by model, event hours and venue."
       },
       {
         "q": "Is the Mirror X good for corporate events?",
@@ -372,7 +372,7 @@
       }
     ],
     "cta": {
-      "heading": "Book the Mirror X for your event",
+      "heading": "Request a custom Mirror X quote",
       "sub": "Tell us your date, venue and rough guest count. We will come back with real pricing — travel included, nothing hidden."
     },
     "comboLinks": [

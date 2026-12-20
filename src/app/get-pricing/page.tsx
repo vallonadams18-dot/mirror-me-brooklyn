@@ -45,7 +45,7 @@ export default function GetPricingPage() {
             travel included.
           </p>
           <p className="mt-4 font-sans text-lg font-semibold text-gold-dark sm:text-xl">
-            Starting at $899 for 3 hours
+            Studio Booth starts at $899 for 3 hours. Other booths are quoted separately.
           </p>
           <p className="mt-1 text-sm text-ink/55">
             Custom packages priced to your event — get a free quote below.
