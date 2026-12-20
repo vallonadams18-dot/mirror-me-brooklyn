@@ -19,6 +19,7 @@ import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/jsonld";
 const CORPORATE_SLUGS = new Set(["corporate-events", "trade-show-photo-booth"]);
 
 export function EventPage({ event }: { event: EventPageData }) {
+  const quoteLabel = event.slug === "corporate-events" ? "Request a Custom Quote" : "Get a Free Quote";
   return (
     <>
       {/* Hero */}
@@ -43,7 +44,7 @@ export function EventPage({ event }: { event: EventPageData }) {
               </p>
               <RatingLine className="mt-6" />
               <div className="mt-7">
-                <CtaButton>Get a Free Quote</CtaButton>
+                <CtaButton>{quoteLabel}</CtaButton>
               </div>
               <p className="mt-4 text-sm text-cream/50">
                 Takes about 30 seconds. No obligation.
@@ -97,7 +98,7 @@ export function EventPage({ event }: { event: EventPageData }) {
               </div>
             ))}
             <div className="mt-10">
-              <CtaButton>Get a Free Quote</CtaButton>
+              <CtaButton>{quoteLabel}</CtaButton>
             </div>
             {event.relatedPost && (
               <div className="mt-10">
@@ -167,7 +168,7 @@ export function EventPage({ event }: { event: EventPageData }) {
             ))}
           </div>
           <div className="mt-12 flex justify-center">
-            <CtaButton>Get a Free Quote</CtaButton>
+            <CtaButton>{quoteLabel}</CtaButton>
           </div>
         </div>
       </section>
@@ -184,7 +185,7 @@ export function EventPage({ event }: { event: EventPageData }) {
             <PhotoCarousel images={event.gallery} />
           </div>
           <div className="mt-12 flex justify-center">
-            <CtaButton>Get a Free Quote</CtaButton>
+            <CtaButton>{quoteLabel}</CtaButton>
           </div>
         </div>
       </section>

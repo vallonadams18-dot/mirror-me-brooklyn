@@ -272,11 +272,11 @@
     "breadcrumb": "Corporate Events",
     "meta": {
       "title": "Corporate Photo Booth Rental NYC | Magic Mirror Brooklyn",
-      "description": "Corporate photo booth rental in NYC for launches, holiday parties, brand activations and conferences. Full branding, lead capture and reporting.",
+      "description": "Plan a corporate photo booth rental in NYC for a conference, company party or launch. See real events, branded prints and custom backdrops. Request a quote.",
       "canonical": "https://www.magicmirrorbrooklyn.com/corporate-events"
     },
     "h1": "Corporate Event Photo Booth Rental in NYC",
-    "heroSub": "Holiday parties, product launches, brand activations and conferences — branded end to end, with data capture if you want it.",
+    "heroSub": "Planning a conference, product launch or company party? We’ll match the booth to your venue, build a backdrop around your brand and staff the experience from setup to the last photo.",
     "heroImg": {
       "alt": "Corporate Event Photo Booth Rental in NYC — photo booth set up at a New York venue",
       "src": "/img/corporate-hero.jpg"
@@ -301,24 +301,23 @@
     ],
     "prose": [
       {
-        "heading": "What a photo booth does for a corporate event",
+        "heading": "Two corporate events, two different setups",
         "paragraphs": [
-          "At an internal event — a holiday party, a summer outing, an awards night — the booth does the social work. It gives people who do not know each other a reason to stand together, and it produces something they take home. That is a different outcome from a photographer circulating the room.",
-          "At an external event — a launch, a trade show stand, a brand activation — the booth is a marketing channel. Every photo that leaves carries your branding, shared by the attendee to an audience that trusts them. It is distribution you cannot buy directly."
+          "At the Google Cloud × Figma community mixer, groups gathered in front of a blue and orange flower wall. We added a custom logo sign above the guests and a branded frame around each print.",
+          "For a ServiceNow conference, we paired a blue backdrop with a matching print frame. The campaign message appeared behind attendees and on the photos they took home."
         ]
       },
       {
-        "heading": "Branding the whole experience",
+        "heading": "What can we customize for your event?",
         "paragraphs": [
-          "We can wrap the booth entirely in your colors, build a custom start screen, apply branded photo overlays, print custom backdrops, and host the images in a branded online gallery or microsite. Consistency matters here — a generic booth in the middle of a carefully branded activation undermines the rest of the spend.",
-          "For a full physical wrap we need two to three weeks' notice so graphics can be printed and applied. Digital-only branding turns around considerably faster if your timeline is tight."
+          "Start with the photo guests will take home. Send your logo, colors and campaign artwork, and we can carry the design from the welcome screen to the printed photo and digital gallery.",
+          "For a product launch, we can fabricate custom signage, print a backdrop or wrap the booth. Allow two to three weeks for a full wrap. On a shorter timeline, ask about digital branding."
         ]
       },
       {
-        "heading": "Capturing data, not just photos",
+        "heading": "Optional lead capture for conferences and trade shows",
         "paragraphs": [
-          "Surveys and questionnaires can be built directly into the booth flow, so you collect product feedback at the moment attendees are most engaged rather than by email a week later. Opt-in contact capture builds a compliant list for remarketing, and we hand over a report of what was gathered.",
-          "The result is an activation you can put numbers against — engagement volume, opt-in rate, shares — rather than one you can only describe."
+          "Guests can choose to leave their contact details or answer a short product survey at the booth. After the event, your team receives a report with the responses and opt-ins."
         ]
       },
       {
@@ -359,8 +358,16 @@
       }
     ],
     "galleryEyebrow": "Real events",
-    "galleryHeading": "Corporate events and activations",
+    "galleryHeading": "Corporate photo booth gallery",
     "gallery": [
+      {
+        "src": "/img/gallery-gcf-01.jpg",
+        "alt": "Guests at the Google Cloud × Figma mixer in front of a blue and orange flower wall"
+      },
+      {
+        "src": "/img/gallery-snow-01.jpg",
+        "alt": "Three conference guests at the blue ServiceNow photo backdrop"
+      },
       {
         "alt": "Branded photo booth activation at a corporate event in New York",
         "src": "/img/branded-hero-2.jpg"
@@ -463,6 +470,11 @@
         "desc": "The full-length interactive mirror that started it all — animated touchscreen, studio lighting, and prints in your hands in seconds."
       },
       {
+        "href": "/mirror-x-photo-booth",
+        "title": "Mirror X for corporate events",
+        "desc": "Welcome guests to a launch or awards night with a six-foot frameless mirror, branded animations and instant prints."
+      },
+      {
         "href": "/360-photo-booth",
         "title": "360 Photo Booth rental in NYC",
         "desc": "A slow-motion camera orbits your guests on a lit platform. It draws a crowd from the moment it switches on."
@@ -489,14 +501,15 @@
       }
     ],
     "cta": {
-      "heading": "Plan your activation with us",
-      "sub": "Tell us the event, the audience and what you need it to achieve. We will come back with a booth recommendation and real pricing."
+      "heading": "Request a custom corporate quote",
+      "sub": "Share your date, venue, guest count, hours and branding needs. We’ll recommend a booth and include travel in your quote."
     },
     "relatedPost": {
       "href": "/blog/corporate-event-photo-booth-ideas",
       "title": "Corporate Event Photo Booth Ideas That Actually Get Used",
       "desc": "Branding, lead capture and the right booth for launches, parties and trade shows."
-    }
+    },
+    "gallerySub": "See the Google Cloud × Figma mixer and ServiceNow conference setups, followed by more corporate events."
   },
   {
     "slug": "special-occasions",
